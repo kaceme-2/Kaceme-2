@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm John Wiester Parma 
 
-<!--
-**kaceme-2/Kaceme-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Roblox Game Developer | Luau Programmer
 
-Here are some ideas to get you started:
+I'm a Roblox game developer passionate about creating immersive experiences, interactive environments, and engaging gameplay systems. I use Roblox Studio and Luau to bring creative ideas to life, solve technical challenges, and continuously improve my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Technologies & Skills
+
+Roblox Studio
+Luau / Lua
+Gameplay Mechanics
+Environment & Map Design
+UI Development
+Game Optimization
+
+ Featured Projects
+
+I'm currently working on Roblox game development projects focused on interactive gameplay, creative environments, and player experiences.
+
+ Goals
+
+Build high-quality Roblox experiences.
+Improve my programming and problem-solving skills.
+Explore AI-assisted development.
+Learn advanced game development techniques.
+
+ Connect With Me
+
+GitHub: "My GitHub Profile" (https://github.com/kaceme-2)
+Roblox: "My Roblox Profile" (https://www.roblox.com/users/5384122801/profile)
+
+Building, learning, and creating one project at a time.
